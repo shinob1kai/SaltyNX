@@ -1,0 +1,54 @@
+init.o: \
+ C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/source/init.c \
+ C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/libnx32_min/nx/include/switch_min.h \
+ C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/libnx32_min/nx/include/switch_min/types.h \
+ C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/libnx32_min/nx/include/switch_min/result.h \
+ C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/libnx32_min/nx/include/switch_min/arm/tls.h \
+ C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/libnx32_min/nx/include/switch_min/arm/cache.h \
+ C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/libnx32_min/nx/include/switch_min/arm/atomics.h \
+ C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/libnx32_min/nx/include/switch_min/arm/counter.h \
+ C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/libnx32_min/nx/include/switch_min/kernel/svc.h \
+ C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/libnx32_min/nx/include/switch_min/arm/thread_context.h \
+ C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/libnx32_min/nx/include/switch_min/kernel/wait.h \
+ C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/libnx32_min/nx/include/switch_min/kernel/mutex.h \
+ C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/libnx32_min/nx/include/switch_min/kernel/tmem.h \
+ C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/libnx32_min/nx/include/switch_min/kernel/shmem.h \
+ C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/libnx32_min/nx/include/switch_min/kernel/event.h \
+ C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/libnx32_min/nx/include/switch_min/kernel/condvar.h \
+ C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/libnx32_min/nx/include/switch_min/kernel/thread.h \
+ C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/libnx32_min/nx/include/switch_min/kernel/virtmem.h \
+ C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/libnx32_min/nx/include/switch_min/kernel/detect.h \
+ C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/libnx32_min/nx/include/switch_min/kernel/ipc.h \
+ C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/libnx32_min/nx/include/switch_min/services/applet.h \
+ C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/libnx32_min/nx/include/switch_min/services/sm.h \
+ C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/libnx32_min/nx/include/switch_min/services/apm.h \
+ C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/libnx32_min/nx/include/switch_min/services/pdm.h \
+ C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/libnx32_min/nx/include/switch_min/runtime/env.h \
+ C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/libnx32_min/nx/include/switch_min/runtime/hosversion.h \
+ C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/source/bootstate.h
+C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/libnx32_min/nx/include/switch_min.h:
+C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/libnx32_min/nx/include/switch_min/types.h:
+C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/libnx32_min/nx/include/switch_min/result.h:
+C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/libnx32_min/nx/include/switch_min/arm/tls.h:
+C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/libnx32_min/nx/include/switch_min/arm/cache.h:
+C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/libnx32_min/nx/include/switch_min/arm/atomics.h:
+C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/libnx32_min/nx/include/switch_min/arm/counter.h:
+C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/libnx32_min/nx/include/switch_min/kernel/svc.h:
+C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/libnx32_min/nx/include/switch_min/arm/thread_context.h:
+C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/libnx32_min/nx/include/switch_min/kernel/wait.h:
+C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/libnx32_min/nx/include/switch_min/kernel/mutex.h:
+C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/libnx32_min/nx/include/switch_min/kernel/tmem.h:
+C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/libnx32_min/nx/include/switch_min/kernel/shmem.h:
+C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/libnx32_min/nx/include/switch_min/kernel/event.h:
+C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/libnx32_min/nx/include/switch_min/kernel/condvar.h:
+C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/libnx32_min/nx/include/switch_min/kernel/thread.h:
+C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/libnx32_min/nx/include/switch_min/kernel/virtmem.h:
+C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/libnx32_min/nx/include/switch_min/kernel/detect.h:
+C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/libnx32_min/nx/include/switch_min/kernel/ipc.h:
+C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/libnx32_min/nx/include/switch_min/services/applet.h:
+C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/libnx32_min/nx/include/switch_min/services/sm.h:
+C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/libnx32_min/nx/include/switch_min/services/apm.h:
+C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/libnx32_min/nx/include/switch_min/services/pdm.h:
+C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/libnx32_min/nx/include/switch_min/runtime/env.h:
+C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/libnx32_min/nx/include/switch_min/runtime/hosversion.h:
+C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/source/bootstate.h:

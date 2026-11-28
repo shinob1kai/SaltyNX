@@ -1,0 +1,525 @@
+Archive member included to satisfy reference by file (symbol)
+
+C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+                              build32/main.o (svcSetHeapSize)
+C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/16.1.0/armv6k/fpu\libgcc.a(_aeabi_uldivmod.o)
+                              build32/printf.o (__aeabi_uldivmod)
+C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/16.1.0/armv6k/fpu\libgcc.a(_udivmoddi4.o)
+                              C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/16.1.0/armv6k/fpu\libgcc.a(_aeabi_uldivmod.o) (__udivmoddi4)
+C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/16.1.0/armv6k/fpu\libgcc.a(_dvmd_tls.o)
+                              C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/16.1.0/armv6k/fpu\libgcc.a(_aeabi_uldivmod.o) (__aeabi_ldiv0)
+
+Merging object attributes
+
+
+Discarded input sections
+
+ .text          0x00000000        0x0 build32/init.o
+ .data          0x00000000        0x0 build32/init.o
+ .bss           0x00000000        0x0 build32/init.o
+ .comment       0x00000000       0x19 build32/init.o
+ .text          0x00000000        0x0 build32/main.o
+ .data          0x00000000        0x0 build32/main.o
+ .bss           0x00000000        0x0 build32/main.o
+ .text.setupAppHeap
+                0x00000000       0x34 build32/main.o
+ .comment       0x00000000       0x19 build32/main.o
+ .text          0x00000000        0x0 build32/printf.o
+ .data          0x00000000        0x0 build32/printf.o
+ .bss           0x00000000        0x0 build32/printf.o
+ .text._out_buffer
+                0x00000000        0xc build32/printf.o
+ .text._out_null
+                0x00000000        0x4 build32/printf.o
+ .text._out_fct
+                0x00000000        0xc build32/printf.o
+ .text._ntoa_format
+                0x00000000      0x6bc build32/printf.o
+ .text._out_char
+                0x00000000        0x4 build32/printf.o
+ .text._vsnprintf
+                0x00000000     0x181c build32/printf.o
+ .rodata._vsnprintf
+                0x00000000       0x4a build32/printf.o
+ .text._strlen  0x00000000       0x2c build32/printf.o
+ .text.printf_  0x00000000       0x44 build32/printf.o
+ .text.sprintf_
+                0x00000000       0x44 build32/printf.o
+ .text.snprintf_
+                0x00000000       0x44 build32/printf.o
+ .text.vsnprintf_
+                0x00000000       0x34 build32/printf.o
+ .text.fctprintf
+                0x00000000       0x48 build32/printf.o
+ .rodata.pow10.0
+                0x00000000       0x50 build32/printf.o
+ .comment       0x00000000       0x19 build32/printf.o
+ .ARM.attributes
+                0x00000000       0x35 build32/printf.o
+ .text          0x00000000        0x0 build32/crt0.o
+ .data          0x00000000        0x0 build32/crt0.o
+ .bss           0x00000000        0x0 build32/crt0.o
+ .text          0x00000000        0x0 build32/svc.o
+ .data          0x00000000        0x0 build32/svc.o
+ .bss           0x00000000        0x0 build32/svc.o
+ .ARM.attributes
+                0x00000000       0x25 build32/svc.o
+ .text          0x00000000        0x0 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .data          0x00000000        0x0 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .bss           0x00000000        0x0 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcSetMemoryPermission
+                0x00000000        0x8 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcSetMemoryAttribute
+                0x00000000        0x8 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcMapMemory
+                0x00000000        0x8 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcUnmapMemory
+                0x00000000        0x8 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcQueryMemory
+                0x00000000       0x18 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcCreateThread
+                0x00000000       0x24 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcStartThread
+                0x00000000        0x8 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcExitThread
+                0x00000000        0x8 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcGetThreadPriority
+                0x00000000       0x18 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcSetThreadPriority
+                0x00000000        0x8 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcSetThreadCoreMask
+                0x00000000        0x8 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcGetCurrentProcessorNumber
+                0x00000000        0x8 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcSignalEvent
+                0x00000000        0x8 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcClearEvent
+                0x00000000        0x8 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcMapSharedMemory
+                0x00000000        0x8 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcUnmapSharedMemory
+                0x00000000        0x8 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcCreateTransferMemory
+                0x00000000       0x18 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcResetSignal
+                0x00000000        0x8 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcWaitSynchronization
+                0x00000000       0x20 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcCancelSynchronization
+                0x00000000        0x8 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcArbitrateLock
+                0x00000000        0x8 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcArbitrateUnlock
+                0x00000000        0x8 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcWaitProcessWideKeyAtomic
+                0x00000000       0x18 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcSignalProcessWideKey
+                0x00000000        0x8 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcGetSystemTick
+                0x00000000        0x8 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcSendSyncRequestWithUserBuffer
+                0x00000000        0x8 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcSendAsyncRequestWithUserBuffer
+                0x00000000       0x18 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcGetProcessId
+                0x00000000       0x1c C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcGetThreadId
+                0x00000000       0x1c C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcBreak
+                0x00000000        0x8 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcOutputDebugString
+                0x00000000        0x8 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcReturnFromException
+                0x00000000        0x8 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcGetInfo
+                0x00000000       0x24 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcMapPhysicalMemory
+                0x00000000        0x8 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcUnmapPhysicalMemory
+                0x00000000        0x8 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcGetResourceLimitLimitValue
+                0x00000000       0x1c C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcGetResourceLimitCurrentValue
+                0x00000000       0x1c C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcSetThreadActivity
+                0x00000000        0x8 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcGetThreadContext3
+                0x00000000        0x8 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcAcceptSession
+                0x00000000       0x18 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcReplyAndReceive
+                0x00000000       0x24 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcReplyAndReceiveWithUserBuffer
+                0x00000000       0x2c C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcMapPhysicalMemoryUnsafe
+                0x00000000        0x8 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcUnmapPhysicalMemoryUnsafe
+                0x00000000        0x8 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcSetUnsafeLimit
+                0x00000000        0x8 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcCreateCodeMemory
+                0x00000000       0x18 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcControlCodeMemory
+                0x00000000        0x8 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcReadWriteRegister
+                0x00000000       0x20 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcCreateSharedMemory
+                0x00000000       0x14 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcMapTransferMemory
+                0x00000000        0x8 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcUnmapTransferMemory
+                0x00000000        0x8 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcCreateInterruptEvent
+                0x00000000       0x18 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcLegacyQueryIoMapping
+                0x00000000       0x1c C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcCreateDeviceAddressSpace
+                0x00000000       0x20 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcAttachDeviceAddressSpace
+                0x00000000        0x8 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcDetachDeviceAddressSpace
+                0x00000000        0x8 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcMapDeviceAddressSpaceByForce
+                0x00000000       0x20 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcMapDeviceAddressSpaceAligned
+                0x00000000       0x20 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcUnmapDeviceAddressSpace
+                0x00000000       0x1c C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcDebugActiveProcess
+                0x00000000       0x18 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcBreakDebugProcess
+                0x00000000        0x8 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcTerminateDebugProcess
+                0x00000000        0x8 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcGetDebugEvent
+                0x00000000        0x8 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcLegacyContinueDebugEvent
+                0x00000000        0x8 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcContinueDebugEvent
+                0x00000000        0x8 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcGetProcessList
+                0x00000000       0x18 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcGetThreadList
+                0x00000000       0x18 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcGetDebugThreadContext
+                0x00000000       0x14 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcSetDebugThreadContext
+                0x00000000       0x18 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcQueryDebugProcessMemory
+                0x00000000       0x18 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcReadDebugProcessMemory
+                0x00000000        0x8 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcWriteDebugProcessMemory
+                0x00000000        0x8 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcGetSystemInfo
+                0x00000000       0x18 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcManageNamedPort
+                0x00000000       0x18 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcConnectToPort
+                0x00000000       0x18 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcSetProcessMemoryPermission
+                0x00000000       0x1c C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcMapProcessMemory
+                0x00000000       0x14 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcUnmapProcessMemory
+                0x00000000       0x14 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcQueryProcessMemory
+                0x00000000       0x20 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcMapProcessCodeMemory
+                0x00000000       0x20 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcUnmapProcessCodeMemory
+                0x00000000       0x20 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcCreateProcess
+                0x00000000       0x18 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcStartProcess
+                0x00000000       0x18 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcTerminateProcess
+                0x00000000        0x8 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcGetProcessInfo
+                0x00000000       0x1c C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcCreateResourceLimit
+                0x00000000       0x18 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text.svcSetResourceLimitLimitValue
+                0x00000000        0x8 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .eh_frame      0x00000000      0x758 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+ .text          0x00000000       0x3c C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/16.1.0/armv6k/fpu\libgcc.a(_aeabi_uldivmod.o)
+ .data          0x00000000        0x0 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/16.1.0/armv6k/fpu\libgcc.a(_aeabi_uldivmod.o)
+ .bss           0x00000000        0x0 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/16.1.0/armv6k/fpu\libgcc.a(_aeabi_uldivmod.o)
+ .debug_line    0x00000000       0x4e C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/16.1.0/armv6k/fpu\libgcc.a(_aeabi_uldivmod.o)
+ .debug_line_str
+                0x00000000       0xce C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/16.1.0/armv6k/fpu\libgcc.a(_aeabi_uldivmod.o)
+ .debug_info    0x00000000       0x24 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/16.1.0/armv6k/fpu\libgcc.a(_aeabi_uldivmod.o)
+ .debug_abbrev  0x00000000       0x14 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/16.1.0/armv6k/fpu\libgcc.a(_aeabi_uldivmod.o)
+ .debug_aranges
+                0x00000000       0x20 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/16.1.0/armv6k/fpu\libgcc.a(_aeabi_uldivmod.o)
+ .debug_str     0x00000000       0xdc C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/16.1.0/armv6k/fpu\libgcc.a(_aeabi_uldivmod.o)
+ .debug_frame   0x00000000       0x2c C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/16.1.0/armv6k/fpu\libgcc.a(_aeabi_uldivmod.o)
+ .ARM.attributes
+                0x00000000       0x1c C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/16.1.0/armv6k/fpu\libgcc.a(_aeabi_uldivmod.o)
+ .text          0x00000000        0x0 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/16.1.0/armv6k/fpu\libgcc.a(_udivmoddi4.o)
+ .data          0x00000000        0x0 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/16.1.0/armv6k/fpu\libgcc.a(_udivmoddi4.o)
+ .bss           0x00000000        0x0 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/16.1.0/armv6k/fpu\libgcc.a(_udivmoddi4.o)
+ .text.__udivmoddi4
+                0x00000000      0x130 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/16.1.0/armv6k/fpu\libgcc.a(_udivmoddi4.o)
+ .debug_info    0x00000000      0x38f C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/16.1.0/armv6k/fpu\libgcc.a(_udivmoddi4.o)
+ .debug_abbrev  0x00000000      0x110 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/16.1.0/armv6k/fpu\libgcc.a(_udivmoddi4.o)
+ .debug_loclists
+                0x00000000      0x1da C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/16.1.0/armv6k/fpu\libgcc.a(_udivmoddi4.o)
+ .debug_aranges
+                0x00000000       0x20 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/16.1.0/armv6k/fpu\libgcc.a(_udivmoddi4.o)
+ .debug_rnglists
+                0x00000000       0x14 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/16.1.0/armv6k/fpu\libgcc.a(_udivmoddi4.o)
+ .debug_line    0x00000000      0x1b9 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/16.1.0/armv6k/fpu\libgcc.a(_udivmoddi4.o)
+ .debug_str     0x00000000      0x682 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/16.1.0/armv6k/fpu\libgcc.a(_udivmoddi4.o)
+ .comment       0x00000000       0x19 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/16.1.0/armv6k/fpu\libgcc.a(_udivmoddi4.o)
+ .debug_frame   0x00000000       0x30 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/16.1.0/armv6k/fpu\libgcc.a(_udivmoddi4.o)
+ .ARM.attributes
+                0x00000000       0x30 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/16.1.0/armv6k/fpu\libgcc.a(_udivmoddi4.o)
+ .text          0x00000000        0x4 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/16.1.0/armv6k/fpu\libgcc.a(_dvmd_tls.o)
+ .data          0x00000000        0x0 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/16.1.0/armv6k/fpu\libgcc.a(_dvmd_tls.o)
+ .bss           0x00000000        0x0 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/16.1.0/armv6k/fpu\libgcc.a(_dvmd_tls.o)
+ .debug_line    0x00000000       0x4a C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/16.1.0/armv6k/fpu\libgcc.a(_dvmd_tls.o)
+ .debug_line_str
+                0x00000000       0xd2 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/16.1.0/armv6k/fpu\libgcc.a(_dvmd_tls.o)
+ .debug_info    0x00000000       0x3c C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/16.1.0/armv6k/fpu\libgcc.a(_dvmd_tls.o)
+ .debug_abbrev  0x00000000       0x26 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/16.1.0/armv6k/fpu\libgcc.a(_dvmd_tls.o)
+ .debug_aranges
+                0x00000000       0x20 C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/16.1.0/armv6k/fpu\libgcc.a(_dvmd_tls.o)
+ .debug_str     0x00000000       0xfc C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/16.1.0/armv6k/fpu\libgcc.a(_dvmd_tls.o)
+ .ARM.attributes
+                0x00000000       0x1c C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/16.1.0/armv6k/fpu\libgcc.a(_dvmd_tls.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+                0x00000000                        PROVIDE (__start__ = 0x0)
+                0x00000000                        . = __start__
+
+.text           0x00000000      0x410
+ *(.crt0)
+ .crt0          0x00000000       0x68 build32/crt0.o
+                0x00000000                _start
+                0x00000060                __nx_exit
+                0x00000068                        . = ALIGN (0x8)
+ *(.text.unlikely .text.*_unlikely .text.unlikely.*)
+ *(.text.exit .text.exit.*)
+ *(.text.startup .text.startup.*)
+ .text.startup.main
+                0x00000068       0xac build32/main.o
+                0x00000068                main
+ *(.text.hot .text.hot.*)
+ *(.text .stub .text.* .gnu.linkonce.t.*)
+ .text.exitProcess
+                0x00000114        0xc build32/init.o
+ .text.__rel_init
+                0x00000120       0x24 build32/init.o
+                0x00000120                __rel_init
+ .text.__rel_exit
+                0x00000144       0x14 build32/init.o
+                0x00000144                __rel_exit
+ .text.saltySDTerm
+                0x00000158       0xe8 build32/main.o
+                0x00000158                saltySDTerm
+ .text.saltySDLoadELF
+                0x00000240      0x180 build32/main.o
+                0x00000240                saltySDLoadELF
+ .text.svcSetHeapSize
+                0x000003c0       0x18 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+                0x000003c0                svcSetHeapSize
+ .text.svcExitProcess
+                0x000003d8        0x8 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+                0x000003d8                svcExitProcess
+ .text.svcSleepThread
+                0x000003e0        0x8 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+                0x000003e0                svcSleepThread
+ .text.svcCloseHandle
+                0x000003e8        0x8 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+                0x000003e8                svcCloseHandle
+ .text.svcConnectToNamedPort
+                0x000003f0       0x18 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+                0x000003f0                svcConnectToNamedPort
+ .text.svcSendSyncRequest
+                0x00000408        0x8 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+                0x00000408                svcSendSyncRequest
+                0x00000410                        . = ALIGN (0x8)
+
+.glue_7         0x00000410        0x0
+ .glue_7        0x00000410        0x0 linker stubs
+
+.glue_7t        0x00000410        0x0
+ .glue_7t       0x00000410        0x0 linker stubs
+
+.vfp11_veneer   0x00000410        0x0
+ .vfp11_veneer  0x00000410        0x0 linker stubs
+
+.v4_bx          0x00000410        0x0
+ .v4_bx         0x00000410        0x0 linker stubs
+
+.plt            0x00000410        0x0
+ .plt           0x00000410        0x0 build32/init.o
+
+.iplt           0x00000410        0x0
+ .iplt          0x00000410        0x0 build32/init.o
+
+.rodata         0x00000410       0x20
+ *(.rodata .rodata.* .gnu.linkonce.r.*)
+ .rodata.main.str1.4
+                0x00000410       0x1b build32/main.o
+                0x00000430                        . = ALIGN (0x8)
+ *fill*         0x0000042b        0x5 
+
+.gnu.version_d  0x00000430        0x0
+ .gnu.version_d
+                0x00000430        0x0 build32/init.o
+
+.gnu.version    0x00000430        0x0
+ .gnu.version   0x00000430        0x0 build32/init.o
+
+.gnu.version_r  0x00000430        0x0
+ .gnu.version_r
+                0x00000430        0x0 build32/init.o
+
+.note.gnu.build-id
+                0x00000430       0x24
+ *(.note.gnu.build-id)
+ .note.gnu.build-id
+                0x00000430       0x24 linker stubs
+
+.got.plt        0x00000454        0xc
+ *(.got.plt .igot.plt)
+ .got.plt       0x00000454        0xc build32/init.o
+                0x00000454                _GLOBAL_OFFSET_TABLE_
+ .igot.plt      0x00000460        0x0 build32/init.o
+
+.data           0x00000460        0x0
+ *(.data .data.* .gnu.linkonce.d.*)
+ .data.rel.ro   0x00000460        0x0 build32/init.o
+ *(.bss .bss.* .gnu.linkonce.b.* COMMON .dynbss)
+ .dynbss        0x00000460        0x0 build32/init.o
+ *(.got .igot)
+ .got           0x00000460        0x0 build32/init.o
+ *(.tdata .tdata.* .tbss .tbss.*)
+ *(.init_array* .fini_array* .preinit_array* .ctors* .dtors*)
+                0x00000001                        ASSERT ((SIZEOF (.data) == 0x0), Bootstrap32 must not have writable data: put variables in BootState (source/bootstate.h))
+
+.rel.dyn        0x00000460        0x0
+ *(.rel.*)
+ .rel.got       0x00000460        0x0 build32/init.o
+ .rel.plt       0x00000460        0x0 build32/init.o
+ .rel.bss       0x00000460        0x0 build32/init.o
+ .rel.data.rel.ro
+                0x00000460        0x0 build32/init.o
+ .rel.iplt      0x00000460        0x0 build32/init.o
+                0x00000001                        ASSERT ((SIZEOF (.rel.dyn) == 0x0), Bootstrap32 must not need relocations: the proc copies it as is)
+
+/DISCARD/
+ *(.group .comment .note .eh_frame .eh_frame_hdr .ARM.exidx* .ARM.extab* .interp .dynamic .dynsym .dynstr .hash .gnu.hash)
+
+.stab
+ *(.stab)
+
+.stabstr
+ *(.stabstr)
+
+.stab.excl
+ *(.stab.excl)
+
+.stab.exclstr
+ *(.stab.exclstr)
+
+.stab.index
+ *(.stab.index)
+
+.stab.indexstr
+ *(.stab.indexstr)
+
+.debug
+ *(.debug)
+
+.line
+ *(.line)
+
+.debug_srcinfo
+ *(.debug_srcinfo)
+
+.debug_sfnames
+ *(.debug_sfnames)
+
+.debug_aranges  0x00000000      0x320
+ *(.debug_aranges)
+ .debug_aranges
+                0x00000000       0x20 build32/crt0.o
+ .debug_aranges
+                0x00000020      0x300 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+
+.debug_pubnames
+ *(.debug_pubnames)
+
+.debug_info     0x00000000       0x47
+ *(.debug_info)
+ .debug_info    0x00000000       0x24 build32/crt0.o
+ .debug_info    0x00000024       0x23 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+
+.debug_abbrev   0x00000000       0x26
+ *(.debug_abbrev)
+ .debug_abbrev  0x00000000       0x14 build32/crt0.o
+ .debug_abbrev  0x00000014       0x12 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+
+.debug_line     0x00000000      0x797
+ *(.debug_line)
+ .debug_line    0x00000000       0x62 build32/crt0.o
+ .debug_line    0x00000062      0x735 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+
+.debug_frame
+ *(.debug_frame)
+
+.debug_str      0x00000000      0x126
+ *(.debug_str)
+ .debug_str     0x00000000      0x126 build32/crt0.o
+                                 0x9a (size before relaxing)
+ .debug_str     0x00000126        0x0 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+                                 0x9a (size before relaxing)
+
+.debug_loc
+ *(.debug_loc)
+
+.debug_macinfo
+ *(.debug_macinfo)
+LOAD build32/init.o
+LOAD build32/main.o
+LOAD build32/printf.o
+LOAD build32/crt0.o
+LOAD build32/svc.o
+LOAD C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a
+LOAD C:/devkitPro/devkitARM/bin/../lib/gcc/arm-none-eabi/16.1.0/armv6k/fpu\libgcc.a
+OUTPUT(saltynx_bootstrap32.elf elf32-littlearm)
+LOAD linker stubs
+
+.ARM.attributes
+                0x00000000       0x37
+ .ARM.attributes
+                0x00000000       0x35 build32/init.o
+ .ARM.attributes
+                0x00000035       0x35 build32/main.o
+ .ARM.attributes
+                0x0000006a       0x25 build32/crt0.o
+ .ARM.attributes
+                0x0000008f       0x25 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+
+.debug_line_str
+                0x00000000      0x118
+ .debug_line_str
+                0x00000000      0x118 build32/crt0.o
+                                 0x8c (size before relaxing)
+ .debug_line_str
+                0x00000118        0x0 C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)
+                                 0x8c (size before relaxing)
+
+.debug_rnglists
+                0x00000000      0x23b
+ .debug_rnglists
+                0x00000000      0x23b C:/Users/Kai/Documents/DEV/SaltyNX-2.1.4/saltysd_bootstrap/../libnx32_min/nx//lib\libnx_min.a(svc.o)

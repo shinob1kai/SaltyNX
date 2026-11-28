@@ -14,6 +14,8 @@ This fork includes many new features (aforementioned NX-FPS and ReverseNX-RT), c
 > [!CAUTION]
 > It is required to have FW installed at least 10.0.0 version
 > 
+> Stock Atmosphere 1.12.2 and Horizon OS 23.5.0 are supported.
+>
 > No technical support for anything else than stock Atmosphere.
 >
 > Using it in online games such as Splatoon 3 can lead to ban as it injects custom code, be aware of that.

@@ -93,8 +93,18 @@ void __appExit(void)
 
 void ABORT_IF_FAILED(Result rc, uint8_t ID) {
     if (R_FAILED(rc)) {
-        uint32_t* address = (uint32_t*)(0x7100000000 + ID);
-        *address = rc;
+        u64 aslr_address = 0;
+        if (R_SUCCEEDED(svcGetInfo(&aslr_address, InfoType_AslrRegionAddress, INVALID_HANDLE, 0))) {
+            uint32_t* address = (uint32_t*)(aslr_address + ID);
+            MemoryInfo memory_info;
+            u32 page_info = 0;
+            if (R_SUCCEEDED(svcQueryMemory(&memory_info, &page_info, (uintptr_t)address))
+                && memory_info.perm & Perm_W
+                && (uintptr_t)address + sizeof(*address) <= memory_info.addr + memory_info.size) {
+                *address = rc;
+            }
+        }
+        SaltyNX_printf(APP_NAME ": initialization failed (stage %u), rc: 0x%x\n", ID, rc);
     }
 }
 
